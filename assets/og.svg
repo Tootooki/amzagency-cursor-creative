@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF3CAC"/>
+      <stop offset="50%" stop-color="#7B2CFF"/>
+      <stop offset="100%" stop-color="#FF7A00"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#000"/>
+  <circle cx="200" cy="180" r="160" fill="url(#bg)" opacity=".9"/>
+  <circle cx="980" cy="460" r="200" fill="#188BFF" opacity=".7"/>
+  <circle cx="700" cy="140" r="90" fill="#FFD426"/>
+  <text x="80" y="360" font-family="Arial Rounded MT Bold, Arial, sans-serif" font-size="96" font-weight="700" fill="#fff">AMZAGENCY</text>
+  <text x="80" y="440" font-family="Arial Rounded MT Bold, Arial, sans-serif" font-size="42" fill="#FF7A00">Studio · Creative Ops</text>
+  <text x="80" y="520" font-family="Arial, sans-serif" font-size="28" fill="#ccc">Independent agency  not affiliated with Amazon</text>
+</svg>
